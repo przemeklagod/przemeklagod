@@ -23,7 +23,9 @@ As a hardware engineer:
 - [x] Preparing own toolchains
 - [x] Debugging using standard (OpenOCD) or dedicated tools
 - [x] Preparing components for FreeRTOS or other OS
-- [x] Multicore platforms (also unsymmetric)
+- [x] Operating systems like linux, unix (Yocto, Buildroot, custom build systems)
+- [x] ML models, training and implementations    
+- [x] Multicore platforms (also asymmetric)
 - [x] Development on not well documented platforms
 
 ## 📫 Contact
